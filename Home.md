@@ -34,11 +34,13 @@ The project was built using the following open source software :
 
 Arduino development system:
 http://arduino.cc/en/main/software
+
 Kicad (schematic diagram)
 http://www.kicad-pcb.org/
 
 Lazarus (FreePascal IDE)
 http://www.lazarus.freepascal.org/
+
 LibreOffice (documentation)
 https://www.libreoffice.org/
 
